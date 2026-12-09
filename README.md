@@ -6,14 +6,14 @@ A centralized web and mobile application designed to streamline reporting, track
 ---
 
 ## 📋 Table of Contents
-* [Features](#-features)
-* [System Stakeholders](#-system-stakeholders)
-* [System Workflows](#-system-workflows)
-* [Tech Stack (Placeholder)](#-tech-stack)
-* [Getting Started](#-getting-started)
-* [Project Structure](#-project-structure)
-* [Contributing](#-contributing)
-* [License](#-license)
+* [Features]
+* [System Stakeholders]
+* [System Workflows]
+* [Tech Stack (Placeholder)]
+* [Getting Started]
+* [Project Structure]
+* [Contributing]
+* [License]
 
 ---
 
