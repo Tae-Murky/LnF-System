@@ -13,7 +13,6 @@ A centralized web and mobile application designed to streamline reporting, track
 * [Getting Started]
 * [Project Structure]
 * [Contributing]
-* [License]
 
 ---
 
@@ -81,6 +80,4 @@ A centralized web and mobile application designed to streamline reporting, track
 4. Push to the branch (`git push origin feature/amazing-feature`).
 5. Open a Pull Request.
 
-## 📄 License
-Distributed under the MIT License. See `LICENSE` for more information.
 ```
